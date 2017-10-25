@@ -1,17 +1,12 @@
----
-title: ExFAT Implementation Notes
-permalink: /ExFAT_Implementation_Notes/
----
-
 Introduction
 ============
 
-This document contains information on the implementation of the [exFAT](/exFAT "wikilink") file system in [The Sleuth Kit](/The_Sleuth_Kit "wikilink") (TSK). Like [FAT](/FAT "wikilink"), exFAT has significant differences with the UNIX file system TSK was originally designed to support, and this document will identify how they were handled. A basic understanding of exFAT is assumed.
+This document contains information on the implementation of the [exFAT](exFAT) file system in The Sleuth Kit (TSK). Like [FAT](FAT), exFAT has significant differences with the UNIX file system TSK was originally designed to support, and this document will identify how they were handled. A basic understanding of exFAT is assumed.
 
 Disk Unit Addressing
 ====================
 
-Like [FAT](/FAT "wikilink"), exFAT saves file content in clusters, which are groupings of consecutive sectors (512-bytes each). It has the same problems as FAT in using these clusters as the addressable units, so like FAT the solution is to use sectors as the addressable unit instead. See [FAT_Implementation_Notes\#Disk_Unit_Addressing](/FAT_Implementation_Notes#Disk_Unit_Addressing "wikilink") for more information.
+Like [FAT](FAT "wikilink"), exFAT saves file content in clusters, which are groupings of consecutive sectors (512-bytes each). It has the same problems as FAT in using these clusters as the addressable units, so like FAT the solution is to use sectors as the addressable unit instead. See [FAT_Implementation_Notes\#Disk_Unit_Addressing](/FAT_Implementation_Notes#Disk_Unit_Addressing "wikilink") for more information.
 
 exFAT should support AF (Advance Format) so it is eventually possible to encounter an exFAT partition with 4K sectors and running in 4kn mode. Keep in mind that unlike legacy FAT and NTFS which have a 64K cluster size limit, exFAT can have clusters (allocation units) up to 32MiB.
 
