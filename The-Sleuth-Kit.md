@@ -26,5 +26,5 @@ General Information
 -------------------
 
 -   [Presentations](Presentations "wikilink")
--   [TSK Version Numbers](TSK_Version_Numbers "wikilink")
--   [Project Communication](Project_Communication "wikilink")
+-   [TSK Version Numbers](TSK-Version-Numbers "wikilink")
+-   [Project Communication](Project-Communication "wikilink")
