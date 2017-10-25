@@ -1,1 +1,1 @@
-[Home](/) / [Tools](/tsk_tools_index)
+[Home](Home) / [Tools](tsk_tools_index)
