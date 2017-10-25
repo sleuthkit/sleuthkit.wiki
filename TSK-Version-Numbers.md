@@ -1,12 +1,6 @@
----
-title: TSK Version Numbers
-permalink: /TSK_Version_Numbers/
----
-
-This page outlines the version numbering strategy in [TSK](/TSK "wikilink") 3.0.0 and beyond. Prior to 3.0,0, there was little formal strategy beyond incrementing for each release and jumping ahead when big features were added.
+This page outlines the version numbering strategy in The Sleuth Kit 3.0.0 and beyond. Prior to 3.0,0, there was little formal strategy beyond incrementing for each release and jumping ahead when big features were added.
 
 Starting with version 3, a 3 number version is being used: X.Y.Z.
-
 -   X increases by 1 when a release has new major features and the Y and Z values reset to 0.
 -   Y increases by 1 when a release has new minor features and the Z value resets to 0.
 -   Z increases by 1 when a release has bug fixes and no new features
