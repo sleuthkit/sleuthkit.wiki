@@ -1,9 +1,4 @@
----
-title: Autopsy User's Guide
-permalink: /Autopsy_User's_Guide/
----
-
-This page contains information on using [Autopsy](/Autopsy "wikilink") in a digital investigation. Refer to the [Autopsy Developer's Guide](/Autopsy_Developer's_Guide "wikilink") for information on developing modules for Autopsy. If you do not find an answer here, you can use the [sleuthkit-users](/sleuthkit-users "wikilink") e-mail list to ask questions.
+This page contains information on using [Autopsy](Autopsy "wikilink") in a digital investigation. Refer to the [Autopsy Developer's Guide](Autopsy_Developer's_Guide "wikilink") for information on developing modules for Autopsy. If you do not find an answer here, you can use the [sleuthkit-users](sleuthkit-users "wikilink") e-mail list to ask questions.
 
 Autopsy 4
 =========
