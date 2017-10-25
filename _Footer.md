@@ -1,0 +1,1 @@
+Content is available under [Attribution-Noncommercial-Share Alike 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)
