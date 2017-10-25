@@ -6,14 +6,14 @@ This document contains information on the implementation of the [exFAT](exFAT) f
 Disk Unit Addressing
 ====================
 
-Like [FAT](FAT "wikilink"), exFAT saves file content in clusters, which are groupings of consecutive sectors (512-bytes each). It has the same problems as FAT in using these clusters as the addressable units, so like FAT the solution is to use sectors as the addressable unit instead. See [FAT_Implementation_Notes\#Disk_Unit_Addressing](/FAT_Implementation_Notes#Disk_Unit_Addressing "wikilink") for more information.
+Like [FAT](FAT "wikilink"), exFAT saves file content in clusters, which are groupings of consecutive sectors (512-bytes each). It has the same problems as FAT in using these clusters as the addressable units, so like FAT the solution is to use sectors as the addressable unit instead. See [FAT_Implementation_Notes\#Disk_Unit_Addressing](FAT_Implementation_Notes#Disk_Unit_Addressing "wikilink") for more information.
 
 exFAT should support AF (Advance Format) so it is eventually possible to encounter an exFAT partition with 4K sectors and running in 4kn mode. Keep in mind that unlike legacy FAT and NTFS which have a 64K cluster size limit, exFAT can have clusters (allocation units) up to 32MiB.
 
 Metadata Addressing
 ===================
 
-Again, exFAT shares the same problems discussed in [FAT_Implementation_Notes\#Metadata_Addressing](/FAT_Implementation_Notes#Metadata_Addressing "wikilink"), and the same solution is used. Note that normal exFAT files have at least three directory entry structures (more the longer the filename is), so the metadata addresses will increase by three or more for files in the same directory.
+Again, exFAT shares the same problems discussed in [FAT_Implementation_Notes\#Metadata_Addressing](FAT_Implementation_Notes#Metadata_Addressing "wikilink"), and the same solution is used. Note that normal exFAT files have at least three directory entry structures (more the longer the filename is), so the metadata addresses will increase by three or more for files in the same directory.
 
 Tool-specific Notes
 ===================
@@ -21,7 +21,7 @@ Tool-specific Notes
 mmls and Partition Codes
 ------------------------
 
-ExFAT shares the same partition code as NTFS, so the string displayed by [mmls](/mmls "wikilink") for type 0x07 is now “NTFS / exFAT (0x07)”. See <http://www.win.tue.nl/~aeb/partitions/partition_types-1.html>
+ExFAT shares the same partition code as NTFS, so the string displayed by [mmls](mmls "wikilink") for type 0x07 is now “NTFS / exFAT (0x07)”. See <http://www.win.tue.nl/~aeb/partitions/partition_types-1.html>
 
 fsstat and FAT Chains
 ---------------------
@@ -33,7 +33,7 @@ Thought for design consideration: The FAT indices are not used for contiguous fi
 Time Information
 ================
 
-ExFAT stores the local time in its timestamp fields, so the notes in [FAT_Implementation_Notes\#Notes_on_Timezones](/FAT_Implementation_Notes#Notes_on_Timezones "wikilink") also apply here. However, exFAT does add some additional issues.
+ExFAT stores the local time in its timestamp fields, so the notes in [FAT_Implementation_Notes\#Notes_on_Timezones](FAT_Implementation_Notes#Notes_on_Timezones "wikilink") also apply here. However, exFAT does add some additional issues.
 
 Last Accessed Time
 ------------------
